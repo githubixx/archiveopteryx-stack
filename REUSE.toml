@@ -1,0 +1,41 @@
+# SPDX-FileCopyrightText: 2026 Robert Wimmer
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+version = 1
+
+# Files distributed by GitHub Spec Kit.
+[[annotations]]
+path = [
+  ".github/skills/speckit-*/**",
+  ".specify/scripts/**",
+  ".specify/templates/**",
+  ".specify/workflows/**",
+  ".specify/.gitignore",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "GitHub, Inc."
+SPDX-License-Identifier = "MIT"
+
+# Project-specific configuration and generated installation metadata.
+[[annotations]]
+path = [
+  ".specify/init-options.json",
+  ".specify/integration.json",
+  ".specify/integrations/*.json",
+  ".specify/memory/.constitution-template.json",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Robert Wimmer"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# Original project documentation and specifications.
+[[annotations]]
+path = [
+  "README.md",
+  ".specify/memory/constitution.md",
+  "specs/**",
+  "docs/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Robert Wimmer"
+SPDX-License-Identifier = "GPL-3.0-or-later"
